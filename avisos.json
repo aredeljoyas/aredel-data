@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "actualizado": "2026-11-11T18:50:17.293Z",
+  "avisos": [
+    {
+      "id": "navidad",
+      "activo": true,
+      "icono": "🎄",
+      "titulo": "Pedidos para Navidad",
+      "texto": "Haz tu pedido antes del 1 de diciembre para garantizar que lo recibas antes de Navidad.",
+      "enlace": "",
+      "boton": "",
+      "frecuencia": "dia",
+      "desde": "2026-11-11",
+      "hasta": "2026-12-02",
+      "fechaLimite": "2026-12-01",
+      "vacDesde": "",
+      "vacHasta": "",
+      "paginas": [
+        "personalizado"
+      ],
+      "rev": 1794423017293
+    },
+    {
+      "id": "vacaciones",
+      "activo": false,
+      "icono": "🌴",
+      "titulo": "Estamos de vacaciones",
+      "texto": "AREDEL estará de vacaciones unos días. Los pedidos se prepararán y enviarán a la vuelta.",
+      "enlace": "",
+      "boton": "",
+      "frecuencia": "dia",
+      "desde": "",
+      "hasta": "",
+      "fechaLimite": "",
+      "vacDesde": "",
+      "vacHasta": "",
+      "paginas": [
+        "todas"
+      ],
+      "rev": 1794423017293
+    },
+    {
+      "id": "ofertas",
+      "activo": false,
+      "icono": "🏷️",
+      "titulo": "Ofertas en la web",
+      "texto": "Tenemos ofertas en la web. ¡Échales un vistazo!",
+      "enlace": "",
+      "boton": "Ver ofertas →",
+      "frecuencia": "visita",
+      "desde": "",
+      "hasta": "",
+      "fechaLimite": "",
+      "vacDesde": "",
+      "vacHasta": "",
+      "paginas": [
+        "todas"
+      ],
+      "rev": 1794423017293
+    },
+    {
+      "id": "novedades",
+      "activo": false,
+      "icono": "✨",
+      "titulo": "Novedades en la web",
+      "texto": "Hemos añadido novedades a la tienda. ¡Descúbrelas!",
+      "enlace": "",
+      "boton": "Ver novedades →",
+      "frecuencia": "visita",
+      "desde": "",
+      "hasta": "",
+      "fechaLimite": "",
+      "vacDesde": "",
+      "vacHasta": "",
+      "paginas": [
+        "todas"
+      ],
+      "rev": 1794423017293
+    },
+    {
+      "id": "otro",
+      "activo": false,
+      "icono": "📣",
+      "titulo": "",
+      "texto": "",
+      "enlace": "",
+      "boton": "Ver más →",
+      "frecuencia": "visita",
+      "desde": "",
+      "hasta": "",
+      "fechaLimite": "",
+      "vacDesde": "",
+      "vacHasta": "",
+      "paginas": [
+        "todas"
+      ],
+      "rev": 1794423017293
+    }
+  ]
+}

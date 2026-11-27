@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-11T18:50:17.293Z",
+  "actualizado": "2026-11-27T06:32:52.317Z",
   "avisos": [
     {
       "id": "navidad",
@@ -19,7 +19,8 @@
       "paginas": [
         "personalizado"
       ],
-      "rev": 1794423017293
+      "ocultarSiSesion": false,
+      "rev": 1795761172317
     },
     {
       "id": "vacaciones",
@@ -38,7 +39,8 @@
       "paginas": [
         "todas"
       ],
-      "rev": 1794423017293
+      "ocultarSiSesion": false,
+      "rev": 1795761172317
     },
     {
       "id": "ofertas",
@@ -57,7 +59,8 @@
       "paginas": [
         "todas"
       ],
-      "rev": 1794423017293
+      "ocultarSiSesion": false,
+      "rev": 1795761172317
     },
     {
       "id": "novedades",
@@ -76,26 +79,48 @@
       "paginas": [
         "todas"
       ],
-      "rev": 1794423017293
+      "ocultarSiSesion": false,
+      "rev": 1795761172317
     },
     {
-      "id": "otro",
+      "id": "bienvenida",
       "activo": false,
-      "icono": "📣",
-      "titulo": "",
-      "texto": "",
-      "enlace": "",
-      "boton": "Ver más →",
-      "frecuencia": "visita",
+      "icono": "🎁",
+      "titulo": "Un regalo de bienvenida",
+      "texto": "Regístrate en AREDEL y obtén un 15% de descuento en tu primera compra con el código BIENVENIDA15.",
+      "enlace": "cuenta.html",
+      "boton": "Registrarme y usar mi descuento →",
+      "frecuencia": "quincena",
       "desde": "",
       "hasta": "",
       "fechaLimite": "",
       "vacDesde": "",
       "vacHasta": "",
       "paginas": [
+        "inicio"
+      ],
+      "ocultarSiSesion": true,
+      "rev": 1795761172317
+    },
+    {
+      "id": "otro",
+      "activo": true,
+      "icono": "📣",
+      "titulo": "Black Friday",
+      "texto": "10% de descuento en toda la web hasta el 29/11",
+      "enlace": "",
+      "boton": "Ver más →",
+      "frecuencia": "visita",
+      "desde": "",
+      "hasta": "2026-11-29",
+      "fechaLimite": "",
+      "vacDesde": "",
+      "vacHasta": "",
+      "paginas": [
         "todas"
       ],
-      "rev": 1794423017293
+      "ocultarSiSesion": false,
+      "rev": 1795761172317
     }
   ]
 }

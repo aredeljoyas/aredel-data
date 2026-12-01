@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-11-27T06:34:52.670Z",
+  "actualizado": "2026-12-01T10:18:01.723Z",
   "avisos": [
     {
       "id": "navidad",
@@ -104,7 +104,7 @@
     },
     {
       "id": "otro",
-      "activo": true,
+      "activo": false,
       "icono": "📣",
       "titulo": "Black Friday",
       "texto": "10% de descuento en toda la web hasta el 29/11 con código de descuento: BLACK FRIDAY",
@@ -120,7 +120,7 @@
         "todas"
       ],
       "ocultarSiSesion": false,
-      "rev": 1795761292669
+      "rev": 1796120281723
     }
   ]
 }

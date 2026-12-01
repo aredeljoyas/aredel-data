@@ -1,18 +1,18 @@
 {
   "version": 1,
-  "actualizado": "2026-12-01T10:18:01.723Z",
+  "actualizado": "2026-12-01T10:19:16.168Z",
   "avisos": [
     {
       "id": "navidad",
       "activo": true,
       "icono": "🎄",
       "titulo": "Pedidos para Navidad",
-      "texto": "Haz tu pedido antes del 1 de diciembre para garantizar que lo recibas antes de Navidad.",
+      "texto": "En los pedidos realizados a partir del 1 de diciembre no podemos garantizar que lo recibas antes del día de Navidad.",
       "enlace": "",
       "boton": "",
       "frecuencia": "dia",
-      "desde": "2026-11-11",
-      "hasta": "2026-12-02",
+      "desde": "2026-12-01",
+      "hasta": "2026-12-24",
       "fechaLimite": "2026-12-01",
       "vacDesde": "",
       "vacHasta": "",
@@ -20,7 +20,7 @@
         "personalizado"
       ],
       "ocultarSiSesion": false,
-      "rev": 1795761172317
+      "rev": 1796120356168
     },
     {
       "id": "vacaciones",
